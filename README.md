@@ -2,10 +2,10 @@
 
 **An Agent Skill that transforms AI assistants into expert economics paper writers, synthesizing best practices from 50+ authoritative guides by Nobel laureates, Clark Medal winners, and leading economists.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Compatible-green.svg)](https://agentskills.io)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Ready-blueviolet.svg)](https://docs.anthropic.com/en/docs/claude-code)
-[![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-Ready-black.svg)](https://openai.com/index/codex/)
+[![[99 Assets/Images/bdfcfccc88537ba7e3983e56c026575f_MD5.svg]]](LICENSE)
+[![[99 Assets/Images/b47d2590c016abc01155a82e8cde0bf0_MD5.svg]]](https://agentskills.io)
+[![[99 Assets/Images/a5144451a07fde32bf1f1415effae002_MD5.svg]]](https://docs.anthropic.com/en/docs/claude-code)
+[![[99 Assets/Images/5fe1528a1e48f9c737d93833db79a5fc_MD5.svg]]](https://openai.com/index/codex/)
 
 ---
 
